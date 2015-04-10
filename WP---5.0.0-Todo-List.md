@@ -1,4 +1,4 @@
-This document keeps track of features that are still to be ported from the 4.x.x series
+This page lists features that are still to be ported from the 4.x.x series
 
 * Quick edit
 * Default recent activity on page links
