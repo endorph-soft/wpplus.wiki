@@ -1,12 +1,8 @@
 This page lists features that are still to be ported from the 4.x.x series
 
 * Quick edit
-* Default recent activity on page links
 * Smilies
 * Spinner menu, in some form
-* Themes (WP Classic, for the moment)
-* Auto mark as read
-* Open watched threads in tabs (attempt Chrome fix whilst you're at it)
 * Probably other things I have forgotten
 
 
