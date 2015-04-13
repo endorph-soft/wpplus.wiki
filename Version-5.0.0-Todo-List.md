@@ -7,7 +7,7 @@ This page lists features that are still to be ported from the 4.x.x series
 * Posts per day on user profiles
 * Show/hide user info toggle
 * Hide various things (forums, deleted posts, footer, etc)
-* Extra thread links (mods/op/reps/etc)
+* Extend "Open Watched Threads in Tabs" to open threads with no unread posts
 * Probably other things I have forgotten
 
 
