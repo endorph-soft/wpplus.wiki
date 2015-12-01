@@ -1,19 +1,9 @@
-This page lists features that are still to be ported from the 4.x.x series
-
-* Quick edit
-* Spinner menu, in some form
-* Posts per day on user profiles
-* Show/hide user info toggle
-* Hide various things (forums, deleted posts, footer, etc)
-* Extend "Open Watched Threads in Tabs" to open threads with no unread posts
-* Probably other things I have forgotten
-
-
-Features that aren't currently planned to be ported
-* Auto updater. All the decent userscript engines have this inbuilt now.
-* Some specific text formatting options (ie, change sidebar font etc). These can be replicated with custom CSS
+Still to be fixed
+* Whirlcode & Smilies in Quick Edit
+* Aura Reset (Whirlpool Limitation)
 
 Possible new features
-* Some sort of way to access user page/top menu/etc whilst you are scrolled down the page
-* Inline images: hide image link/make the image the link etc
+* Show user name next to User ID under Hidden Users in the settings panel
+* Option to show a placeholder or randomly generated avatar for users that have not chosen one
+* Thread statistics/graphical timeline
 
