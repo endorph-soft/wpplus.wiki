@@ -3,7 +3,5 @@ Still to be fixed
 * Aura Reset (Whirlpool Limitation)
 
 Possible new features
-* Show user name next to User ID under Hidden Users in the settings panel
 * Option to show a placeholder or randomly generated avatar for users that have not chosen one
 * Thread statistics/graphical timeline
-
